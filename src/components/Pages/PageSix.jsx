@@ -57,9 +57,9 @@ export default function PageSix() {
       />
 
       {/* Invitation Text Container (Positioned in Open Sky to the Right of the Pillar) */}
-      <div className="absolute top-[5%] sm:top-[5.5%] md:top-[6%] left-[17%] right-[2%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-2">
+      <div className="absolute top-[2.5%] sm:top-[3%] md:top-[3.5%] left-[17%] right-[2%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-2">
         {/* Sacred Om Emblem */}
-        <div ref={addToRefs} className="flex justify-center w-full mb-1 sm:mb-1.5 gpu-layer">
+        <div ref={addToRefs} className="flex justify-center w-full mb-1 gpu-layer">
           <img
             src={omLogo}
             alt="Om Emblem"
@@ -69,7 +69,7 @@ export default function PageSix() {
         </div>
 
         {/* Auspicious Lord Ganesha Emblem */}
-        <div ref={addToRefs} className="flex justify-center w-full mb-1 sm:mb-1.5 gpu-layer">
+        <div ref={addToRefs} className="flex justify-center w-full mb-1 gpu-layer">
           <img
             src={ganeshaLogo}
             alt="Lord Ganesha Emblem"
@@ -81,7 +81,7 @@ export default function PageSix() {
         {/* Divine Invocation in Hindi */}
         <p
           ref={addToRefs}
-          className="font-hindi text-[#3a2216] text-[13px] sm:text-[14px] md:text-[15px] tracking-wider mb-2.5 sm:mb-3 font-normal leading-tight gpu-layer"
+          className="font-hindi text-[#3a2216] text-[13px] sm:text-[14px] md:text-[15px] tracking-wider mb-1.5 sm:mb-2 font-normal leading-tight gpu-layer"
         >
           ॥ श्री गणेशाय नमः ॥
         </p>
@@ -91,7 +91,7 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-cormorant italic text-[#5c4033] text-[14px] sm:text-[15px] md:text-[15.5px] leading-tight mb-1 gpu-layer"
         >
-          With the blessings of
+          With the grace of almighty <br />and heavenly blessings of
         </p>
 
         {/* Grandparents */}
@@ -99,28 +99,34 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-cormorant font-normal text-[#2e1d15] text-[16.5px] sm:text-[17.5px] md:text-[18.5px] leading-snug gpu-layer"
         >
-          Late Satish Kr. Keshri
+          LATE SHRI SATISH KR. KESHRI
         </h3>
         <h3
           ref={addToRefs}
-          className="font-cormorant font-normal text-[#2e1d15] text-[16.5px] sm:text-[17.5px] md:text-[18.5px] leading-snug mb-2.5 sm:mb-3 gpu-layer"
+          className="font-cormorant font-normal text-[#2e1d15] text-[16.5px] sm:text-[17.5px] md:text-[18.5px] leading-snug mb-1.5 sm:mb-2 gpu-layer"
         >
-          &amp; Smt. Rita Keshri
+          &amp; SMT. RITA KESHRI
         </h3>
 
         {/* Formal Invitation Request */}
-        <div className="space-y-0.5 mb-2 sm:mb-2.5">
+        <div className="space-y-0.5 mb-1.5 sm:mb-2">
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#442f25] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed tracking-wide gpu-layer"
           >
-            The Keshri family requests the honour of your presence
+            together with her loved ones, the Keshri family
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#442f25] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed tracking-wide gpu-layer"
           >
-            at the wedding of their beloved granddaughter
+            requests the honour of your presence
+          </p>
+          <p
+            ref={addToRefs}
+            className="font-cormorant font-normal text-[#442f25] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed tracking-wide gpu-layer"
+          >
+            at the wedding of her beloved granddaughter
           </p>
         </div>
 
@@ -140,7 +146,7 @@ export default function PageSix() {
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            (D/o Mrs. Sangeeta &amp; Mr. Shekhar Keshri)
+            D/O Mrs. Sangeeta &amp; Mr. Shekhar Keshri
           </p>
 
         </div>
@@ -169,19 +175,19 @@ export default function PageSix() {
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            (Grand S/o Late Shri Sunil KR. Mehrotra
+            Grand S/o Late Shri Sunil KR. Mehrotra
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            &amp; Smt. Madhu Mehrotra)
+            &amp; Smt. Madhu Mehrotra
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            (S/o Mrs. Roli Mehrotra &amp; Mr. Kishan Mehrotra)
+            S/O Mrs. Roli &amp; Mr. Kishan Mehrotra
           </p>
         </div>
       </div>
