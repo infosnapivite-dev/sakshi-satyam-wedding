@@ -10,6 +10,7 @@ import PageFive from './components/Pages/PageFive';
 import PageSix from './components/Pages/PageSix';
 import PageSeven from './components/Pages/PageSeven';
 import AudioPlayer from './components/Audio/AudioPlayer';
+import EventModal from './components/Events/EventModal';
 
 import './styles/iphone-mockup.css';
 
@@ -20,6 +21,7 @@ export default function App() {
   const lenisRef = useRef(null);
   const autoScrollTimerRef = useRef(null);
   const [isOpened, setIsOpened] = useState(false);
+  const [selectedEvent, setSelectedEvent] = useState(null);
 
   useEffect(() => {
     const scrollerEl = scrollContainerRef.current;
@@ -72,14 +74,18 @@ export default function App() {
   // When invitation is opened, unlock Lenis and update scroll dimensions
   useEffect(() => {
     if (isOpened && lenisRef.current) {
-      lenisRef.current.start();
-      const timer = setTimeout(() => {
-        lenisRef.current?.resize();
-        ScrollTrigger.refresh();
-      }, 60);
-      return () => clearTimeout(timer);
+      if (selectedEvent) {
+        lenisRef.current.stop();
+      } else {
+        lenisRef.current.start();
+        const timer = setTimeout(() => {
+          lenisRef.current?.resize();
+          ScrollTrigger.refresh();
+        }, 60);
+        return () => clearTimeout(timer);
+      }
     }
-  }, [isOpened]);
+  }, [isOpened, selectedEvent]);
 
   const handleOpenInvitation = () => {
     setIsOpened(true);
@@ -153,7 +159,7 @@ export default function App() {
         <main
           id="mockup-scroll-container"
           ref={scrollContainerRef}
-          className={`inner-app-scroll gpu-layer ${!isOpened ? 'overflow-y-hidden' : 'overflow-y-auto'}`}
+          className={`inner-app-scroll gpu-layer ${!isOpened || selectedEvent ? 'overflow-y-hidden' : 'overflow-y-auto'}`}
         >
           <div id="scroll-content" className="w-full flex flex-col min-h-full gpu-layer">
             {/* Opening Page Section (img1 smoothly blends into img2) */}
@@ -175,7 +181,7 @@ export default function App() {
                 <PageThree />
 
                 {/* Page 4: Events itinerary cards inside envelope */}
-                <PageFour />
+                <PageFour onSelectEvent={setSelectedEvent} />
 
                 {/* Page 5: Running Countdown Clock */}
                 <PageFive />
@@ -189,6 +195,14 @@ export default function App() {
             )}
           </div>
         </main>
+
+        {/* Fullscreen Event Background Viewer (Paper Unroll From Bottom-Left & Roll-Back Close) */}
+        {selectedEvent && (
+          <EventModal
+            event={selectedEvent}
+            onClose={() => setSelectedEvent(null)}
+          />
+        )}
       </IPhoneFrame>
     </div>
   );

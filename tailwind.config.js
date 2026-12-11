@@ -25,6 +25,7 @@ export default {
         playfair: ['"Playfair Display"', 'serif'],
         script: ['"Alex Brush"', '"Great Vibes"', '"Cormorant Garamond"', 'cursive', 'serif'],
         wolmer: ['"Wolmer"', '"Cormorant Garamond"', 'serif'],
+        donatora: ['"Donatora"', '"Cormorant Garamond"', '"Playfair Display"', 'serif'],
         cinzel: ['"Cinzel"', 'serif'],
         hindi: ['"Rozha One"', '"Nirmala UI"', '"Mangal"', 'serif'],
         sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],

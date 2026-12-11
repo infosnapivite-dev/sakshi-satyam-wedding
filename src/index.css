@@ -12,6 +12,18 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Donatora';
+  src: url('./assets/Donatora Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-donatora {
+  font-family: 'Donatora', 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
 /* Base resets adhering to PRD */
 html, body {
   margin: 0;

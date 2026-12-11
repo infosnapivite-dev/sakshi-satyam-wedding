@@ -146,7 +146,7 @@ export default function PageSix() {
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            D/O Mrs. Sangeeta &amp; Mr. Shekhar Keshri
+            Daughter of Mrs. Sangeeta &amp; Mr. Shekhar Keshri
           </p>
 
         </div>
@@ -175,7 +175,7 @@ export default function PageSix() {
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            Grand S/o Late Shri Sunil KR. Mehrotra
+            Grand Son of Late Shri Sunil KR. Mehrotra
           </p>
           <p
             ref={addToRefs}
@@ -187,7 +187,7 @@ export default function PageSix() {
             ref={addToRefs}
             className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[13.5px] leading-relaxed gpu-layer"
           >
-            S/O Mrs. Roli &amp; Mr. Kishan Mehrotra
+            Son of Mrs. Roli &amp; Mr. Kishan Mehrotra
           </p>
         </div>
       </div>
