@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
+import { Instagram } from 'lucide-react';
 import page7Bg from '../../assets/page7.jpg';
 import dividerImg from '../../assets/divider.webp';
 
@@ -10,6 +11,7 @@ export default function PageSeven() {
   const dividerRef = useRef(null);
   const namesRef = useRef(null);
   const hashtagRef = useRef(null);
+  const igRef = useRef(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -50,6 +52,12 @@ export default function PageSeven() {
           { autoAlpha: 0, y: 14 },
           { autoAlpha: 0.9, y: 0, duration: 0.95, ease: 'power2.out', force3D: true },
           '-=0.55'
+        )
+        .fromTo(
+          igRef.current,
+          { autoAlpha: 0, y: 10 },
+          { autoAlpha: 0.85, y: 0, duration: 0.85, ease: 'power2.out', force3D: true },
+          '-=0.5'
         );
     }, containerRef);
 
@@ -72,7 +80,7 @@ export default function PageSeven() {
       />
 
       {/* Closing Message Overlay (Bottom Dark Area) */}
-      <div className="absolute inset-x-0 bottom-[4%] sm:bottom-[4.5%] md:bottom-[4.5%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-4">
+      <div className="absolute inset-x-0 bottom-[7.5%] sm:bottom-[8%] md:bottom-[8%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-4">
         {/* Poetic Invitation Sign-off - Scaled Up with Staggered Entrance */}
         <p
           ref={line1Ref}
@@ -108,10 +116,27 @@ export default function PageSeven() {
         {/* Official Wedding Hashtag - Scaled Up */}
         <span
           ref={hashtagRef}
-          className="font-cormorant text-[#c7bcab] text-[12.5px] sm:text-[13.5px] md:text-[11.5px] font-medium tracking-[0.18em] uppercase mt-2.5 md:mt-1.5 opacity-90 gpu-layer"
+          className="font-cormorant text-[#c7bcab] text-[12.5px] sm:text-[13.5px] md:text-[11.5px] font-medium tracking-[0.18em] uppercase mt-1.5 opacity-90 gpu-layer"
         >
           #SakshiSeSatyamTak
         </span>
+      </div>
+
+      {/* Bottom Instagram Handle */}
+      <div
+        ref={igRef}
+        className="absolute inset-x-0 bottom-2.5 sm:bottom-3 md:bottom-2.5 flex justify-center z-20 pointer-events-auto select-none gpu-layer"
+      >
+        <a
+          href="https://www.instagram.com/snapivite/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram @snapivite"
+          className="inline-flex items-center gap-1.5 text-[#c7bcab]/80 hover:text-[#f5eedc] transition-colors duration-200 font-cormorant text-[12px] sm:text-[13px] md:text-[11px] tracking-[0.14em]"
+        >
+          <Instagram className="w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-3 md:h-3 flex-shrink-0" />
+          <span>snapivite</span>
+        </a>
       </div>
     </section>
   );
