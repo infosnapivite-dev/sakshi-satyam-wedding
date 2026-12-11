@@ -12,7 +12,7 @@ const ITINERARY_CARDS = [
   {
     id: 'bandhani-bazar',
     title: 'BANDHANI BAZAR',
-    topPct: '37.8%',
+    topPct: '37.6%',
     bgImage: bandhaniBazarBg,
     details: {
       day: 'FRIDAY',
@@ -29,7 +29,7 @@ const ITINERARY_CARDS = [
   {
     id: 'ace-of-hearts',
     title: 'ACE OF HEARTS',
-    topPct: '46.0%',
+    topPct: '45.7%',
     bgImage: aceOfHeartsBg,
     details: {
       day: 'FRIDAY',
@@ -52,7 +52,7 @@ const ITINERARY_CARDS = [
   {
     id: 'safari-tales',
     title: 'SAFARI TALES',
-    topPct: '54.1%',
+    topPct: '53.8%',
     bgImage: safariTalesBg,
     details: {
       day: 'SATURDAY',
@@ -76,7 +76,7 @@ const ITINERARY_CARDS = [
   {
     id: 'lunar-whisper',
     title: 'LUNAR WHISPER',
-    topPct: '63.1%',
+    topPct: '61.9%',
     bgImage: lunarWhisperBg,
     details: {
       day: 'SATURDAY',
@@ -100,7 +100,7 @@ const ITINERARY_CARDS = [
   {
     id: 'rajbagh',
     title: 'RAJBAGH',
-    topPct: '71.2%',
+    topPct: '70.0%',
     bgImage: rajbaghBg,
     details: {
       day: 'SUNDAY',
@@ -192,7 +192,7 @@ export default function PageFour({ onSelectEvent }) {
             ref={(el) => (cardsRef.current[index] = el)}
             onClick={() => onSelectEvent?.(card)}
             aria-label={`View ${card.title}`}
-            className="group flex flex-col items-center justify-center text-center w-[80%] max-w-[310px] py-1.5 pointer-events-auto cursor-pointer bg-transparent border-0 focus:outline-none transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98] gpu-layer"
+            className="group flex flex-col items-center justify-center text-center w-[80%] max-w-[310px] py-1 pointer-events-auto cursor-pointer bg-transparent border-0 focus:outline-none transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98] gpu-layer"
           >
             {/* Card Event Title */}
             <span className="font-cinzel font-semibold text-[#2c1508] text-[14px] sm:text-[15px] md:text-[13.5px] tracking-[0.15em] uppercase leading-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.35)]">
@@ -203,7 +203,7 @@ export default function PageFour({ onSelectEvent }) {
             <img
               src={dividerImg}
               alt="Divider"
-              className="w-[115px] sm:w-[128px] md:w-[104px] h-auto object-contain pointer-events-none select-none opacity-95 mt-1 sm:mt-1.5 md:mt-1 gpu-layer"
+              className="w-[115px] sm:w-[128px] md:w-[104px] h-auto object-contain pointer-events-none select-none opacity-95 -mt-3 gpu-layer"
               draggable={false}
             />
           </button>
