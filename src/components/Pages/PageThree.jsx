@@ -54,7 +54,7 @@ export default function PageThree() {
     <section
       ref={containerRef}
       id="page-3"
-      className="relative w-full h-[100dvh] md:h-[852px] min-h-[100dvh] md:min-h-[852px] flex-shrink-0 gpu-layer overflow-hidden select-none"
+      className="relative w-full h-[100dvh] md:h-[100cqh] min-h-[100dvh] md:min-h-[100cqh] flex-shrink-0 gpu-layer overflow-hidden select-none"
     >
       {/* Background Image */}
       <img
@@ -72,17 +72,17 @@ export default function PageThree() {
           <img
             src={coupleNames}
             alt="Sakshi & Satyam"
-            className="w-[140px] sm:w-[155px] md:w-[168px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            className="w-[140px] sm:w-[155px] md:w-[138px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
             draggable={false}
           />
         </div>
 
         {/* Ornamental Divider - Scaled Up */}
-        <div ref={dividerRef} className="gpu-layer flex justify-center w-full my-2.5 sm:my-3">
+        <div ref={dividerRef} className="gpu-layer flex justify-center w-full my-2.5 sm:my-3 md:my-2">
           <img
             src={dividerImg}
             alt="Ornamental Divider"
-            className="w-[98px] sm:w-[110px] md:w-[122px] h-auto object-contain pointer-events-none select-none opacity-95 gpu-layer"
+            className="w-[98px] sm:w-[110px] md:w-[100px] h-auto object-contain pointer-events-none select-none opacity-95 gpu-layer"
             draggable={false}
           />
         </div>
@@ -91,13 +91,13 @@ export default function PageThree() {
         <div className="gpu-layer flex flex-col items-center w-full">
           <p
             ref={line1Ref}
-            className="font-cormorant italic font-medium text-[#4a2c35] text-[13.5px] sm:text-[15px] md:text-[16px] leading-[1.4] tracking-wide"
+            className="font-cormorant italic font-medium text-[#4a2c35] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
           >
             And amidst these timeless walls,
           </p>
           <p
             ref={line2Ref}
-            className="font-cormorant italic font-medium text-[#4a2c35] text-[13.5px] sm:text-[15px] md:text-[16px] leading-[1.4] tracking-wide"
+            className="font-cormorant italic font-medium text-[#4a2c35] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
           >
             a new story begins.
           </p>

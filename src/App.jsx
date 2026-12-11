@@ -165,7 +165,7 @@ export default function App() {
             {/* Opening Page Section (img1 smoothly blends into img2) */}
             <section
               id="opening-page"
-              className="relative w-full h-[100dvh] md:h-[852px] min-h-[100dvh] md:min-h-[852px] flex-shrink-0 gpu-layer overflow-hidden"
+              className="relative w-full h-[100dvh] md:h-[100cqh] min-h-[100dvh] md:min-h-[100cqh] flex-shrink-0 gpu-layer overflow-hidden"
             >
               <OpeningScreen
                 onOpen={handleOpenInvitation}

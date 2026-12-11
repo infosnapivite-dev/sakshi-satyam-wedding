@@ -216,6 +216,12 @@
   overflow: hidden;
 }
 
+@media (min-width: 601px) {
+  .inner-app-container {
+    container-type: size;
+  }
+}
+
 .inner-app-scroll {
   position: relative;
   width: 100%;

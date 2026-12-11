@@ -169,7 +169,7 @@ export default function PageFour({ onSelectEvent }) {
     <section
       ref={containerRef}
       id="page-4"
-      className="relative w-full h-[100dvh] md:h-[852px] min-h-[100dvh] md:min-h-[852px] flex-shrink-0 gpu-layer overflow-hidden select-none"
+      className="relative w-full h-[100dvh] md:h-[100cqh] min-h-[100dvh] md:min-h-[100cqh] flex-shrink-0 gpu-layer overflow-hidden select-none"
     >
       {/* Background Illustration (Envelope & Stepped Cards) */}
       <img
@@ -195,7 +195,7 @@ export default function PageFour({ onSelectEvent }) {
             className="group flex flex-col items-center justify-center text-center w-[80%] max-w-[310px] py-1.5 pointer-events-auto cursor-pointer bg-transparent border-0 focus:outline-none transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98] gpu-layer"
           >
             {/* Card Event Title */}
-            <span className="font-cinzel font-semibold text-[#2c1508] text-[14px] sm:text-[15px] md:text-[16px] tracking-[0.15em] uppercase leading-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.35)]">
+            <span className="font-cinzel font-semibold text-[#2c1508] text-[14px] sm:text-[15px] md:text-[13.5px] tracking-[0.15em] uppercase leading-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.35)]">
               {card.title}
             </span>
 
@@ -203,7 +203,7 @@ export default function PageFour({ onSelectEvent }) {
             <img
               src={dividerImg}
               alt="Divider"
-              className="w-[115px] sm:w-[128px] md:w-[138px] h-auto object-contain pointer-events-none select-none opacity-95 mt-1 sm:mt-1.5 gpu-layer"
+              className="w-[115px] sm:w-[128px] md:w-[104px] h-auto object-contain pointer-events-none select-none opacity-95 mt-1 sm:mt-1.5 md:mt-1 gpu-layer"
               draggable={false}
             />
           </button>

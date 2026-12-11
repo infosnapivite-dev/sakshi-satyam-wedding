@@ -96,7 +96,7 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
   return (
     <div
       onClick={handlePageClick}
-      className="relative w-full h-full min-h-[100dvh] md:min-h-[852px] overflow-hidden select-none gpu-layer cursor-pointer"
+      className="relative w-full h-full min-h-[100dvh] md:min-h-[100cqh] overflow-hidden select-none gpu-layer cursor-pointer"
       aria-label="Opening Page"
     >
       {/* Underlying Image: img2 (Base Layer) */}
@@ -130,9 +130,9 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
       {showPrompt && (
         <div
           ref={promptRef}
-          className="absolute top-14 sm:top-16 md:top-20 inset-x-0 flex flex-col items-center justify-center pointer-events-none select-none z-20 px-6 text-center gpu-layer"
+          className="absolute top-14 sm:top-16 md:top-14 inset-x-0 flex flex-col items-center justify-center pointer-events-none select-none z-20 px-6 text-center gpu-layer"
         >
-          <p className="font-cormorant text-[20px] sm:text-[23px] md:text-[25px] font-medium tracking-[0.1em] sm:tracking-[0.14em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.92)]">
+          <p className="font-cormorant text-[20px] sm:text-[23px] md:text-[20px] font-medium tracking-[0.1em] sm:tracking-[0.14em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.92)]">
             Tap to Light Up the Fort
           </p>
         </div>

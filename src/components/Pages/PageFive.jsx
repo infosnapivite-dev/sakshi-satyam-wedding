@@ -96,7 +96,7 @@ export default function PageFive() {
     <section
       ref={containerRef}
       id="page-5"
-      className="relative w-full h-[100dvh] md:h-[852px] min-h-[100dvh] md:min-h-[852px] flex-shrink-0 gpu-layer overflow-hidden select-none"
+      className="relative w-full h-[100dvh] md:h-[100cqh] min-h-[100dvh] md:min-h-[100cqh] flex-shrink-0 gpu-layer overflow-hidden select-none"
     >
       {/* Background Image: Fort Ramparts, Lantern & Hills */}
       <img
@@ -112,22 +112,22 @@ export default function PageFive() {
         {/* Poetic Inscription - Scaled Up with Smooth Entrance */}
         <p
           ref={inscriptionRef}
-          className="font-cormorant text-[#2c1a11] text-[20px] sm:text-[23px] md:text-[25px] tracking-wide mb-8 sm:mb-10 font-normal leading-tight gpu-layer"
+          className="font-cormorant text-[#2c1a11] text-[20px] sm:text-[23px] md:text-[19.5px] tracking-wide mb-8 sm:mb-10 md:mb-6 font-normal leading-tight gpu-layer"
         >
           The wait for forever is almost over
         </p>
 
         {/* 4-Unit Live Countdown Clock Matching Reference Image Typography */}
-        <div className="flex items-start justify-center gap-2.5 sm:gap-4 md:gap-5 w-full max-w-[360px]">
+        <div className="flex items-start justify-center gap-2.5 sm:gap-4 md:gap-3.5 w-full max-w-[360px]">
           {/* DAYS */}
           <div
             ref={daysRef}
-            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] gpu-layer"
+            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[56px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
               {String(timeLeft.days).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
               DAYS
             </span>
           </div>
@@ -135,18 +135,18 @@ export default function PageFive() {
           {/* Vertical Divider */}
           <div
             ref={(el) => (dividersRef.current[0] = el)}
-            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[46px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
+            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
           />
 
           {/* HOURS */}
           <div
             ref={hoursRef}
-            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] gpu-layer"
+            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[56px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
               {String(timeLeft.hours).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
               HOURS
             </span>
           </div>
@@ -154,18 +154,18 @@ export default function PageFive() {
           {/* Vertical Divider */}
           <div
             ref={(el) => (dividersRef.current[1] = el)}
-            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[46px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
+            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
           />
 
           {/* MINUTES */}
           <div
             ref={minutesRef}
-            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] gpu-layer"
+            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[56px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
               {String(timeLeft.minutes).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
               MINUTES
             </span>
           </div>
@@ -173,18 +173,18 @@ export default function PageFive() {
           {/* Vertical Divider */}
           <div
             ref={(el) => (dividersRef.current[2] = el)}
-            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[46px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
+            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
           />
 
           {/* SECONDS */}
           <div
             ref={secondsRef}
-            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] gpu-layer"
+            className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[56px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
               {String(timeLeft.seconds).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
               SECONDS
             </span>
           </div>
