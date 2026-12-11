@@ -107,7 +107,7 @@ const ITINERARY_CARDS = [
       date: '24',
       month: 'JANUARY',
       heading: 'RAJBAGH',
-      time: '5:00 pm varmala',
+      time: 'Wedding Ceremony',
       preposition: 'at',
       venue: 'Bawari',
       dressCodeLabel: 'Dress Code:',
