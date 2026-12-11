@@ -78,7 +78,7 @@ export default function PageThree() {
         </div>
 
         {/* Ornamental Divider - Scaled Up */}
-        <div ref={dividerRef} className="gpu-layer flex justify-center w-full my-2.5 sm:my-3 md:my-2">
+        <div ref={dividerRef} className="gpu-layer flex justify-center w-full my-0.5 sm:my-1 md:my-0.5">
           <img
             src={dividerImg}
             alt="Ornamental Divider"

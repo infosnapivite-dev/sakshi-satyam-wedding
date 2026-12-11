@@ -105,8 +105,8 @@ export default function App() {
       lenisRef.current.resize();
       ScrollTrigger.refresh();
       lenisRef.current.scrollTo('#page-3', {
-        duration: 2.0,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        duration: 3.5,
+        easing: (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
       });
     } else if (scrollerEl) {
       scrollerEl.scrollTo({
@@ -116,14 +116,14 @@ export default function App() {
     }
   };
 
-  // Called when the second image is fully visible: waits 4 seconds then auto-scrolls to Page 3
+  // Called when the second image is fully visible: waits 1 second then slowly auto-scrolls to Page 3
   const handleSecondImageVisible = () => {
     if (autoScrollTimerRef.current) {
       clearTimeout(autoScrollTimerRef.current);
     }
     autoScrollTimerRef.current = setTimeout(() => {
       scrollToPageThree();
-    }, 4000);
+    }, 1000);
   };
 
   // Cancel pending auto-scroll if the user manually starts scrolling with wheel or touch
@@ -180,14 +180,14 @@ export default function App() {
                 {/* Page 3: Couple photo with typography & ornament divider */}
                 <PageThree />
 
+                {/* Page 6: Formal Wedding Invitation Announcement */}
+                <PageSix />
+
                 {/* Page 4: Events itinerary cards inside envelope */}
                 <PageFour onSelectEvent={setSelectedEvent} />
 
                 {/* Page 5: Running Countdown Clock */}
                 <PageFive />
-
-                {/* Page 6: Formal Wedding Invitation Announcement */}
-                <PageSix />
 
                 {/* Page 7: Grand Finale & Official Wedding Hashtag */}
                 <PageSeven />

@@ -5,6 +5,7 @@ import sakshiTitle from '../../assets/sakshi-title.png';
 import satyamTitle from '../../assets/satyam-title.png';
 import omLogo from '../../assets/om logo.png';
 import ganeshaLogo from '../../assets/ganesha logo.png';
+import kalashImg from '../../assets/kalash.webp';
 
 export default function PageSix() {
   const containerRef = useRef(null);
@@ -46,6 +47,7 @@ export default function PageSix() {
       ref={containerRef}
       id="page-6"
       className="relative w-full h-[100dvh] md:h-[100cqh] min-h-[100dvh] md:min-h-[100cqh] flex-shrink-0 gpu-layer overflow-hidden select-none"
+      style={{ containerType: 'size' }}
     >
       {/* Background Image: Stone Pillar, Floral Urli, Ledge & Landscape */}
       <img
@@ -56,24 +58,29 @@ export default function PageSix() {
         decoding="async"
       />
 
-      {/* Invitation Text Container (Positioned in Open Sky to the Right of the Pillar) */}
-      <div className="absolute top-[2.5%] sm:top-[3%] md:top-[3.5%] left-[17%] right-[2%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-2">
+      {/* Invitation Text Container (Proportionally Scaled for All Mobile & Desktop Screen Sizes) */}
+      <div
+        className="absolute left-[16%] right-[1.5%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-1"
+        style={{ top: '2%' }}
+      >
         {/* Sacred Om Emblem */}
-        <div ref={addToRefs} className="flex justify-center w-full mb-1 md:mb-0.5 gpu-layer">
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBottom: '0.3cqh' }}>
           <img
             src={omLogo}
             alt="Om Emblem"
-            className="w-[28px] sm:w-[32px] md:w-[24px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            className="h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            style={{ width: 'clamp(24px, min(3.8cqh, 8.2cqw), 38px)' }}
             draggable={false}
           />
         </div>
 
         {/* Auspicious Lord Ganesha Emblem */}
-        <div ref={addToRefs} className="flex justify-center w-full mb-1 md:mb-0.5 gpu-layer">
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBottom: '0.3cqh' }}>
           <img
             src={ganeshaLogo}
             alt="Lord Ganesha Emblem"
-            className="w-[40px] sm:w-[46px] md:w-[34px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            className="h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            style={{ width: 'clamp(34px, min(5.2cqh, 11.5cqw), 52px)' }}
             draggable={false}
           />
         </div>
@@ -81,7 +88,11 @@ export default function PageSix() {
         {/* Divine Invocation in Hindi */}
         <p
           ref={addToRefs}
-          className="font-hindi text-[#3a2216] text-[13px] sm:text-[14px] md:text-[12px] tracking-wider mb-1.5 sm:mb-2 md:mb-1.5 font-normal leading-tight gpu-layer"
+          className="font-hindi text-[#3a2216] tracking-wider font-normal leading-tight gpu-layer"
+          style={{
+            fontSize: 'clamp(13.5px, min(2.15cqh, 4.6cqw), 19.5px)',
+            marginBottom: '0.8cqh',
+          }}
         >
           ॥ श्री गणेशाय नमः ॥
         </p>
@@ -89,7 +100,11 @@ export default function PageSix() {
         {/* Blessings Header */}
         <p
           ref={addToRefs}
-          className="font-cormorant italic text-[#5c4033] text-[14px] sm:text-[15px] md:text-[12.5px] leading-tight mb-1 md:mb-0.5 gpu-layer"
+          className="font-cormorant italic text-[#5c4033] leading-tight gpu-layer"
+          style={{
+            fontSize: 'clamp(14px, min(2.25cqh, 4.8cqw), 20px)',
+            marginBottom: '0.35cqh',
+          }}
         >
           With the grace of almighty <br />and heavenly blessings of
         </p>
@@ -97,95 +112,121 @@ export default function PageSix() {
         {/* Grandparents */}
         <h3
           ref={addToRefs}
-          className="font-cormorant font-normal text-[#2e1d15] text-[16.5px] sm:text-[17.5px] md:text-[14.5px] leading-snug gpu-layer"
+          className="font-cormorant font-normal text-[#2e1d15] leading-snug gpu-layer"
+          style={{ fontSize: 'clamp(16px, min(2.65cqh, 5.6cqw), 23.5px)' }}
         >
           LATE SHRI SATISH KR. KESHRI
         </h3>
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBlock: '0.15cqh' }}>
+          <img
+            src={kalashImg}
+            alt="Kalash"
+            className="h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            style={{ width: 'clamp(22px, min(3.6cqh, 7.6cqw), 34px)' }}
+            draggable={false}
+          />
+        </div>
         <h3
           ref={addToRefs}
-          className="font-cormorant font-normal text-[#2e1d15] text-[16.5px] sm:text-[17.5px] md:text-[14.5px] leading-snug mb-1.5 sm:mb-2 md:mb-1.5 gpu-layer"
+          className="font-cormorant font-normal text-[#2e1d15] leading-snug gpu-layer"
+          style={{
+            fontSize: 'clamp(16px, min(2.65cqh, 5.6cqw), 23.5px)',
+            marginBottom: '0.8cqh',
+          }}
         >
           &amp; SMT. RITA KESHRI
         </h3>
 
         {/* Formal Invitation Request */}
-        <div className="space-y-0.5 md:space-y-0 mb-1.5 sm:mb-2 md:mb-1">
+        <div style={{ marginBottom: '0.7cqh' }}>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#442f25] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug tracking-wide gpu-layer"
+            className="font-cormorant font-normal text-[#442f25] leading-snug tracking-wide gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             together with her loved ones, the Keshri family
           </p>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#442f25] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug tracking-wide gpu-layer"
+            className="font-cormorant font-normal text-[#442f25] leading-snug tracking-wide gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             requests the honour of your presence
           </p>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#442f25] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug tracking-wide gpu-layer"
+            className="font-cormorant font-normal text-[#442f25] leading-snug tracking-wide gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             at the wedding of her beloved granddaughter
           </p>
         </div>
 
-        {/* Bride Name (Scaled Up) */}
-        <div ref={addToRefs} className="my-0.5 flex justify-center w-full gpu-layer">
+        {/* Bride Name */}
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBlock: '0.15cqh' }}>
           <img
             src={sakshiTitle}
             alt="Sakshi"
-            className="w-[115px] sm:w-[126px] md:w-[104px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            className="h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            style={{ width: 'clamp(110px, min(16.8cqh, 36cqw), 158px)' }}
             draggable={false}
           />
         </div>
 
         {/* Bride Family Details */}
-        <div className="space-y-0.5 mb-2 sm:mb-2.5 md:mb-1">
+        <div style={{ marginBottom: '0.7cqh' }}>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug gpu-layer"
+            className="font-cormorant font-normal text-[#38251b] leading-snug gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             Daughter of Mrs. Sangeeta &amp; Mr. Shekhar Keshri
           </p>
-
         </div>
 
         {/* Connecting Word */}
         <p
           ref={addToRefs}
-          className="font-cormorant italic text-[#5c4033] text-[14.5px] sm:text-[15.5px] md:text-[13px] my-0.5 leading-none gpu-layer"
+          className="font-cormorant italic text-[#5c4033] leading-none gpu-layer"
+          style={{
+            fontSize: 'clamp(14.5px, min(2.35cqh, 5cqw), 21px)',
+            marginBlock: '0.15cqh',
+          }}
         >
           with
         </p>
 
-        {/* Groom Name (Scaled Up) */}
-        <div ref={addToRefs} className="my-0.5 flex justify-center w-full gpu-layer">
+        {/* Groom Name */}
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBlock: '0.15cqh' }}>
           <img
             src={satyamTitle}
             alt="Satyam"
-            className="w-[125px] sm:w-[136px] md:w-[112px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            className="h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
+            style={{ width: 'clamp(118px, min(18cqh, 38.5cqw), 168px)' }}
             draggable={false}
           />
         </div>
 
         {/* Groom Family Details */}
-        <div className="space-y-0.5 md:space-y-0">
+        <div>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug gpu-layer"
+            className="font-cormorant font-normal text-[#38251b] leading-snug gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             Grand Son of Late Shri Sunil KR. Mehrotra
           </p>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug gpu-layer"
+            className="font-cormorant font-normal text-[#38251b] leading-snug gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             &amp; Smt. Madhu Mehrotra
           </p>
           <p
             ref={addToRefs}
-            className="font-cormorant font-normal text-[#38251b] text-[12px] sm:text-[13px] md:text-[11px] leading-relaxed md:leading-snug gpu-layer"
+            className="font-cormorant font-normal text-[#38251b] leading-snug gpu-layer"
+            style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.25cqw), 17.5px)' }}
           >
             Son of Mrs. Roli &amp; Mr. Kishan Mehrotra
           </p>
