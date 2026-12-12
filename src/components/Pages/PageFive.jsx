@@ -112,7 +112,7 @@ export default function PageFive() {
         {/* Poetic Inscription - Scaled Up with Smooth Entrance */}
         <p
           ref={inscriptionRef}
-          className="font-cormorant text-[#2c1a11] text-[20px] sm:text-[23px] md:text-[19.5px] tracking-wide mb-8 sm:mb-10 md:mb-6 font-normal leading-tight gpu-layer"
+          className="font-cormorant text-[#382419] text-[20px] sm:text-[23px] md:text-[19.5px] tracking-wide mb-8 sm:mb-10 md:mb-6 font-normal leading-tight gpu-layer"
         >
           The wait for forever is almost over
         </p>
@@ -124,10 +124,10 @@ export default function PageFive() {
             ref={daysRef}
             className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#382419]">
               {String(timeLeft.days).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#382419] mt-2 md:mt-1.5">
               DAYS
             </span>
           </div>
@@ -135,7 +135,7 @@ export default function PageFive() {
           {/* Vertical Divider */}
           <div
             ref={(el) => (dividersRef.current[0] = el)}
-            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
+            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#382419]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
           />
 
           {/* HOURS */}
@@ -143,10 +143,10 @@ export default function PageFive() {
             ref={hoursRef}
             className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#382419]">
               {String(timeLeft.hours).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#382419] mt-2 md:mt-1.5">
               HOURS
             </span>
           </div>
@@ -154,7 +154,7 @@ export default function PageFive() {
           {/* Vertical Divider */}
           <div
             ref={(el) => (dividersRef.current[1] = el)}
-            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
+            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#382419]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
           />
 
           {/* MINUTES */}
@@ -162,10 +162,10 @@ export default function PageFive() {
             ref={minutesRef}
             className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#382419]">
               {String(timeLeft.minutes).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#382419] mt-2 md:mt-1.5">
               MINUTES
             </span>
           </div>
@@ -173,7 +173,7 @@ export default function PageFive() {
           {/* Vertical Divider */}
           <div
             ref={(el) => (dividersRef.current[2] = el)}
-            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#2c1a11]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
+            className="countdown-divider w-[1px] h-[36px] sm:h-[42px] md:h-[34px] bg-[#382419]/60 mt-1 sm:mt-1.5 gpu-layer origin-center"
           />
 
           {/* SECONDS */}
@@ -181,10 +181,10 @@ export default function PageFive() {
             ref={secondsRef}
             className="countdown-card flex flex-col items-center min-w-[54px] sm:min-w-[62px] md:min-w-[50px] gpu-layer"
           >
-            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#2c1a11]">
+            <span className="countdown-num font-cormorant font-medium text-[44px] sm:text-[50px] md:text-[42px] leading-none text-[#382419]">
               {String(timeLeft.seconds).padStart(2, '0')}
             </span>
-            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#2c1a11] mt-2 md:mt-1.5">
+            <span className="font-cormorant font-medium text-[11px] sm:text-[12px] md:text-[10.5px] uppercase tracking-[0.18em] text-[#382419] mt-2 md:mt-1.5">
               SECONDS
             </span>
           </div>

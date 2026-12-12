@@ -195,7 +195,7 @@ export default function PageFour({ onSelectEvent }) {
             className="group flex flex-col items-center justify-center text-center w-[80%] max-w-[310px] py-1 pointer-events-auto cursor-pointer bg-transparent border-0 focus:outline-none transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98] gpu-layer"
           >
             {/* Card Event Title */}
-            <span className="font-cinzel font-semibold text-[#2c1508] text-[14px] sm:text-[15px] md:text-[13.5px] tracking-[0.15em] uppercase leading-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.35)]">
+            <span className="font-cinzel font-semibold text-[#382419] text-[14px] sm:text-[15px] md:text-[13.5px] tracking-[0.15em] uppercase leading-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.35)]">
               {card.title}
             </span>
 

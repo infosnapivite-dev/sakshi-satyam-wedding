@@ -1,7 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import page3Bg from '../../assets/page3.jpg';
-import coupleNames from '../../assets/couple-names.png';
 import dividerImg from '../../assets/divider.webp';
 
 export default function PageThree() {
@@ -67,14 +66,25 @@ export default function PageThree() {
 
       {/* Elegant Typography Overlay (Upper Right Quadrant matching reference) */}
       <div className="absolute top-[8.5%] right-[4%] w-[52%] max-w-[235px] flex flex-col items-center text-center pointer-events-none select-none gpu-layer z-20">
-        {/* Couple Names (Sakshi & Satyam) - Scaled Up */}
-        <div ref={namesRef} className="gpu-layer flex justify-center w-full">
-          <img
-            src={coupleNames}
-            alt="Sakshi & Satyam"
-            className="w-[140px] sm:w-[155px] md:w-[138px] h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
-            draggable={false}
-          />
+        {/* Couple Names (SAKSHI / & / SATYAM) in Wolmer Font */}
+        <div
+          ref={namesRef}
+          className="gpu-layer flex flex-col items-center w-full text-[#382419]"
+          style={{
+            letterSpacing: '0px',
+            fontVariantLigatures: 'common-ligatures contextual',
+            fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
+          }}
+        >
+          <span className="font-wolmer font-normal text-[30px] sm:text-[34px] md:text-[29px] leading-[1.05] uppercase">
+            SAKSHI
+          </span>
+          <span className="font-wolmer font-normal text-[21px] sm:text-[24px] md:text-[20px] leading-[1.1] my-0.5">
+            &amp;
+          </span>
+          <span className="font-wolmer font-normal text-[30px] sm:text-[34px] md:text-[29px] leading-[1.05] uppercase">
+            SATYAM
+          </span>
         </div>
 
         {/* Ornamental Divider - Scaled Up */}
@@ -91,13 +101,13 @@ export default function PageThree() {
         <div className="gpu-layer flex flex-col items-center w-full">
           <p
             ref={line1Ref}
-            className="font-cormorant italic font-medium text-[#4a2c35] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
+            className="font-cormorant italic font-medium text-[#382419] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
           >
             And amidst these timeless walls,
           </p>
           <p
             ref={line2Ref}
-            className="font-cormorant italic font-medium text-[#4a2c35] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
+            className="font-cormorant italic font-medium text-[#382419] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
           >
             a new story begins.
           </p>
