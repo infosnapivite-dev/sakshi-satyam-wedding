@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { Instagram } from 'lucide-react';
 import page7Bg from '../../assets/page7.jpg';
-import dividerImg from '../../assets/divider.webp';
+import whiteDividerImg from '../../assets/white divider.webp';
 
 export default function PageSeven() {
   const containerRef = useRef(null);
@@ -95,12 +95,12 @@ export default function PageSeven() {
           Sharad Chacha, Shradha and Shreshth  await the pleasure of your presence as Sakshi begins her forever with Satyam.
         </p>
 
-        {/* Ornamental Gold Divider - Scaled Up */}
+        {/* Ornamental White Divider */}
         <div ref={dividerRef} className="flex justify-center w-full my-1 sm:my-1.5 gpu-layer">
           <img
-            src={dividerImg}
+            src={whiteDividerImg}
             alt="Divider"
-            className="w-[98px] sm:w-[110px] md:w-[96px] h-auto object-contain pointer-events-none select-none opacity-90 brightness-110 gpu-layer"
+            className="w-[98px] sm:w-[110px] md:w-[96px] h-auto object-contain pointer-events-none select-none opacity-95 gpu-layer"
             draggable={false}
           />
         </div>
