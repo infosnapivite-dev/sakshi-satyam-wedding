@@ -116,7 +116,7 @@ export default function PageSeven() {
         {/* Official Wedding Hashtag - Scaled Up */}
         <span
           ref={hashtagRef}
-          className="font-cormorant text-[#c7bcab] text-[12.5px] sm:text-[13.5px] md:text-[11.5px] font-medium tracking-[0.18em] uppercase mt-1.5 opacity-90 gpu-layer"
+          className="font-cormorant text-[#c7bcab] text-[14px] sm:text-[15px] md:text-[13px] font-medium tracking-[0.14em] mt-1.5 opacity-90 gpu-layer"
         >
           #SakshiSeSatyamTak
         </span>
