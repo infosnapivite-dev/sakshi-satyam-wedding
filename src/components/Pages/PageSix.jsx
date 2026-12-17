@@ -58,11 +58,11 @@ export default function PageSix() {
 
       {/* Invitation Text Container (Proportionally Scaled for All Mobile & Desktop Screen Sizes) */}
       <div
-        className="absolute left-[16%] right-[1.5%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-1"
-        style={{ top: '2%' }}
+        className="absolute left-[18%] right-[2%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-1"
+        style={{ top: '2%', transform: 'translateX(-6px)', gap: '0.68cqh' }}
       >
         {/* Sacred Om Emblem */}
-        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBottom: '0.3cqh' }}>
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer">
           <img
             src={omLogo}
             alt="Om Emblem"
@@ -73,7 +73,7 @@ export default function PageSix() {
         </div>
 
         {/* Auspicious Lord Ganesha Emblem */}
-        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBottom: '0.3cqh' }}>
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer">
           <img
             src={ganeshaLogo}
             alt="Lord Ganesha Emblem"
@@ -88,8 +88,7 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-hindi text-[#382419] tracking-wider font-normal leading-tight gpu-layer"
           style={{
-            fontSize: 'clamp(12.5px, min(1.98cqh, 4.25cqw), 18px)',
-            marginBottom: '0.8cqh',
+            fontSize: 'clamp(13px, calc(min(1.95cqh, 3.8cqw) + 1px), 18px)',
           }}
         >
           ॥ श्री गणेशाय नमः ॥
@@ -100,8 +99,7 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-cormorant italic text-[#382419] leading-tight gpu-layer"
           style={{
-            fontSize: 'clamp(13px, min(2.08cqh, 4.45cqw), 18.5px)',
-            marginBottom: '0.35cqh',
+            fontSize: 'clamp(13.5px, calc(min(2.05cqh, 3.9cqw) + 1px), 18.5px)',
           }}
         >
           With the grace of almighty <br />and heavenly blessings of
@@ -111,11 +109,11 @@ export default function PageSix() {
         <h3
           ref={addToRefs}
           className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
-          style={{ fontSize: 'clamp(14.5px, min(2.42cqh, 5.15cqw), 21.5px)' }}
+          style={{ fontSize: 'clamp(14.5px, calc(min(2.35cqh, 4.3cqw) + 1px), 20.5px)' }}
         >
           LATE SHRI SATISH KR. KESHRI
         </h3>
-        <div ref={addToRefs} className="flex justify-center w-full gpu-layer" style={{ marginBlock: '0.15cqh' }}>
+        <div ref={addToRefs} className="flex justify-center w-full gpu-layer">
           <img
             src={kalashImg}
             alt="Kalash"
@@ -128,33 +126,32 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
           style={{
-            fontSize: 'clamp(14.5px, min(2.42cqh, 5.15cqw), 21.5px)',
-            marginBottom: '0.8cqh',
+            fontSize: 'clamp(14.5px, calc(min(2.35cqh, 4.3cqw) + 1px), 20.5px)',
           }}
         >
-          &amp; SMT. RITA KESHRI
+          SMT. RITA KESHRI
         </h3>
 
         {/* Formal Invitation Request */}
-        <div style={{ marginBottom: '1.15cqh' }}>
+        <div>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-[1.15] tracking-wide gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
-            together with her loved ones, the Keshri family
+            together with her loved ones,
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-[1.15] tracking-wide gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
             requests the honour of your presence
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-[1.15] tracking-wide gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
             at the wedding of her beloved granddaughter
           </p>
@@ -165,8 +162,8 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-wolmer font-normal text-[#382419] uppercase leading-none gpu-layer"
           style={{
-            fontSize: 'clamp(24px, min(4.0cqh, 8.6cqw), 36px)',
-            marginBlock: '0.5cqh',
+            fontSize: 'clamp(24px, calc(min(3.9cqh, 7.6cqw) + 1px), 35px)',
+            marginTop: '1.05cqh',
             letterSpacing: '0px',
             fontVariantLigatures: 'common-ligatures contextual',
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
@@ -176,11 +173,11 @@ export default function PageSix() {
         </h2>
 
         {/* Bride Family Details */}
-        <div style={{ marginBottom: '1.15cqh' }}>
+        <div>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
             Daughter of Mrs. Sangeeta &amp; Mr. Shekhar Keshri
           </p>
@@ -191,8 +188,7 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-cormorant italic text-[#382419] leading-none gpu-layer"
           style={{
-            fontSize: 'clamp(13px, min(2.15cqh, 4.6cqw), 19px)',
-            marginBlock: '0.5cqh',
+            fontSize: 'clamp(13.5px, calc(min(2.1cqh, 4.0cqw) + 1px), 19px)',
           }}
         >
           with
@@ -203,8 +199,9 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-wolmer font-normal text-[#382419] uppercase leading-none gpu-layer"
           style={{
-            fontSize: 'clamp(24px, min(4.0cqh, 8.6cqw), 36px)',
-            marginBlock: '0.5cqh',
+            fontSize: 'clamp(24px, calc(min(3.9cqh, 7.6cqw) + 1px), 35px)',
+            marginTop: '1.05cqh',
+            marginBottom: '0.45cqh',
             letterSpacing: '0px',
             fontVariantLigatures: 'common-ligatures contextual',
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
@@ -218,21 +215,21 @@ export default function PageSix() {
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
             Grand Son of Late Shri Sunil KR. Mehrotra
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
             &amp; Smt. Madhu Mehrotra
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
-            style={{ fontSize: 'clamp(11.5px, min(1.88cqh, 3.9cqw), 16px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)' }}
           >
             Son of Mrs. Roli &amp; Mr. Kishan Mehrotra
           </p>

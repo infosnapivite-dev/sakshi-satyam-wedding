@@ -12,7 +12,7 @@ const ITINERARY_CARDS = [
   {
     id: 'bandhani-bazar',
     title: 'BANDHANI BAZAR',
-    topPct: '37.6%',
+    topPct: '36.5%',
     bgImage: bandhaniBazarBg,
     details: {
       day: 'FRIDAY',
@@ -24,6 +24,7 @@ const ITINERARY_CARDS = [
       venue: 'Courtyard and Poolside',
       dressCodeLabel: 'Dress Code:',
       dressCode: 'Simple Rajasthani Traditional Attire',
+      offsetTop: '4.5%',
     },
   },
   {
@@ -41,6 +42,7 @@ const ITINERARY_CARDS = [
       venue: 'Aravali Lawn',
       dressCodeLabel: 'Dress Code:',
       dressCode: 'Western Formals - Elegant & Sophisticated',
+      offsetTop: '4%',
       colors: {
         primary: '#6d1a21',
         date: '#e06c88',
@@ -88,7 +90,7 @@ const ITINERARY_CARDS = [
       venue: 'Aravali Lawns',
       dressCodeLabel: 'Dress Code:',
       dressCode: 'Aurora-Inspired Glamour-Lehenga &\nFestive Indian Wear',
-      offsetTop: '19%',
+      offsetTop: '16%',
       colors: {
         primary: '#f3ebd3',
         date: '#f3ebd3',
@@ -112,6 +114,7 @@ const ITINERARY_CARDS = [
       venue: 'Bawari',
       dressCodeLabel: 'Dress Code:',
       dressCode: 'Traditional Indian Wedding Attire',
+      offsetTop: '2.2%',
       colors: {
         primary: '#8b1e24',
         date: '#787124',

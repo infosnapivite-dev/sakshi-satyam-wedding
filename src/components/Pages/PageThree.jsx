@@ -76,13 +76,13 @@ export default function PageThree() {
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
           }}
         >
-          <span className="font-wolmer font-normal text-[30px] sm:text-[34px] md:text-[29px] leading-[1.05] uppercase">
+          <span className="font-wolmer font-normal text-[33px] sm:text-[37px] md:text-[32px] leading-[1.05] uppercase">
             SAKSHI
           </span>
-          <span className="font-wolmer font-normal text-[21px] sm:text-[24px] md:text-[20px] leading-[1.1] my-0.5">
+          <span className="font-wolmer font-normal text-[23px] sm:text-[26px] md:text-[22px] leading-[1.1] my-0.5">
             &amp;
           </span>
-          <span className="font-wolmer font-normal text-[30px] sm:text-[34px] md:text-[29px] leading-[1.05] uppercase">
+          <span className="font-wolmer font-normal text-[33px] sm:text-[37px] md:text-[32px] leading-[1.05] uppercase">
             SATYAM
           </span>
         </div>
@@ -101,15 +101,15 @@ export default function PageThree() {
         <div className="gpu-layer flex flex-col items-center w-full">
           <p
             ref={line1Ref}
-            className="font-cormorant italic font-medium text-[#382419] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
+            className="font-cormorant italic font-medium text-[#382419] text-[15px] sm:text-[16.5px] md:text-[14.5px] leading-[1.35] tracking-wide"
           >
-            And amidst these timeless walls,
+            And amidst these timeless
           </p>
           <p
             ref={line2Ref}
-            className="font-cormorant italic font-medium text-[#382419] text-[13.5px] sm:text-[15px] md:text-[13px] leading-[1.4] tracking-wide"
+            className="font-cormorant italic font-medium text-[#382419] text-[15px] sm:text-[16.5px] md:text-[14.5px] leading-[1.35] tracking-wide"
           >
-            a new story begins.
+            walls, a new story begins.
           </p>
         </div>
       </div>

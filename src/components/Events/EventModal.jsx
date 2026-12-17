@@ -189,7 +189,7 @@ export default function EventModal({ event, onClose }) {
               <span
                 className="font-donatora font-bold tracking-[0.22em] uppercase leading-none"
                 style={{
-                  fontSize: 'clamp(11px, min(1.85cqh, 3.9cqw), 17px)',
+                  fontSize: 'clamp(12px, min(2.05cqh, 4.3cqw), 19px)',
                   color: colors.primary,
                 }}
               >
@@ -198,7 +198,7 @@ export default function EventModal({ event, onClose }) {
               <span
                 className="font-donatora font-semibold leading-[0.88]"
                 style={{
-                  fontSize: 'clamp(38px, min(7.2cqh, 15.5cqw), 66px)',
+                  fontSize: 'clamp(42px, min(7.9cqh, 17cqw), 72px)',
                   color: colors.date,
                 }}
               >
@@ -207,7 +207,7 @@ export default function EventModal({ event, onClose }) {
               <span
                 className="font-donatora font-bold tracking-[0.18em] uppercase leading-none"
                 style={{
-                  fontSize: 'clamp(11px, min(1.85cqh, 3.9cqw), 17px)',
+                  fontSize: 'clamp(12px, min(2.05cqh, 4.3cqw), 19px)',
                   color: colors.primary,
                 }}
               >
@@ -218,10 +218,10 @@ export default function EventModal({ event, onClose }) {
               <h2
                 className="font-wolmer font-normal tracking-normal uppercase leading-none"
                 style={{
-                  fontSize: 'clamp(19px, min(3.4cqh, 7.2cqw), 32px)',
+                  fontSize: 'clamp(21px, min(3.75cqh, 7.9cqw), 35px)',
                   color: colors.primary,
-                  marginTop: '1.8cqh',
-                  marginBottom: '1.2cqh',
+                  marginTop: '1.6cqh',
+                  marginBottom: '1.1cqh',
                   letterSpacing: '0px',
                   WebkitTextStroke: '0.35px currentColor',
                   fontVariantLigatures: 'common-ligatures contextual',
@@ -235,7 +235,7 @@ export default function EventModal({ event, onClose }) {
               <p
                 className="font-donatora font-bold leading-tight whitespace-pre-line"
                 style={{
-                  fontSize: 'clamp(14px, min(2.4cqh, 5.1cqw), 22px)',
+                  fontSize: 'clamp(17px, min(2.85cqh, 6cqw), 25.5px)',
                   color: colors.accent,
                 }}
               >
@@ -246,9 +246,9 @@ export default function EventModal({ event, onClose }) {
               <p
                 className="font-donatora font-semibold leading-none"
                 style={{
-                  fontSize: 'clamp(12px, min(2.05cqh, 4.4cqw), 18.5px)',
+                  fontSize: 'clamp(18.5px, min(3.1cqh, 6.5cqw), 27.5px)',
                   color: colors.preposition,
-                  marginTop: '1.2cqh',
+                  marginTop: '1.1cqh',
                 }}
               >
                 {event.details.preposition}
@@ -256,7 +256,7 @@ export default function EventModal({ event, onClose }) {
               <p
                 className="font-donatora font-bold leading-tight"
                 style={{
-                  fontSize: 'clamp(14px, min(2.35cqh, 5cqw), 21.5px)',
+                  fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23.5px)',
                   color: colors.accent,
                   marginTop: '0.35cqh',
                 }}
@@ -268,17 +268,17 @@ export default function EventModal({ event, onClose }) {
               <p
                 className="font-donatora font-bold leading-tight"
                 style={{
-                  fontSize: 'clamp(14px, min(2.35cqh, 5cqw), 21px)',
+                  fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23px)',
                   color: colors.primary,
-                  marginTop: '1.5cqh',
+                  marginTop: '1.35cqh',
                 }}
               >
                 {event.details.dressCodeLabel}
               </p>
               <p
-                className="font-donatora font-semibold leading-tight max-w-[90%] whitespace-pre-line"
+                className="font-donatora font-semibold leading-tight max-w-[92%] whitespace-pre-line"
                 style={{
-                  fontSize: 'clamp(11.5px, min(2.05cqh, 4.35cqw), 18.5px)',
+                  fontSize: 'clamp(12.5px, min(2.25cqh, 4.75cqw), 20.5px)',
                   color: colors.accent,
                   marginTop: '0.35cqh',
                 }}
