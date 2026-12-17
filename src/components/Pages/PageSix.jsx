@@ -109,7 +109,10 @@ export default function PageSix() {
         <h3
           ref={addToRefs}
           className="font-cormorant font-normal text-[#382419] leading-snug gpu-layer"
-          style={{ fontSize: 'clamp(14.5px, calc(min(2.35cqh, 4.3cqw) + 1px), 20.5px)' }}
+          style={{
+            fontSize: 'clamp(14.5px, calc(min(2.35cqh, 4.3cqw) + 1px), 20.5px)',
+            marginTop: '1px',
+          }}
         >
           LATE SHRI SATISH KR. KESHRI
         </h3>
@@ -164,6 +167,7 @@ export default function PageSix() {
           style={{
             fontSize: 'clamp(24px, calc(min(3.9cqh, 7.6cqw) + 1px), 35px)',
             marginTop: '1.05cqh',
+            marginBottom: '-2px',
             letterSpacing: '0px',
             fontVariantLigatures: 'common-ligatures contextual',
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
@@ -201,7 +205,7 @@ export default function PageSix() {
           style={{
             fontSize: 'clamp(24px, calc(min(3.9cqh, 7.6cqw) + 1px), 35px)',
             marginTop: '1.05cqh',
-            marginBottom: '0.45cqh',
+            marginBottom: 'calc(0.45cqh - 2px)',
             letterSpacing: '0px',
             fontVariantLigatures: 'common-ligatures contextual',
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
