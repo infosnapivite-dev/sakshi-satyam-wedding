@@ -9,6 +9,7 @@ import PageFour from './components/Pages/PageFour';
 import PageFive from './components/Pages/PageFive';
 import PageSix from './components/Pages/PageSix';
 import PageSeven from './components/Pages/PageSeven';
+import PageEight from './components/Pages/PageEight';
 import AudioPlayer from './components/Audio/AudioPlayer';
 import EventModal from './components/Events/EventModal';
 
@@ -188,6 +189,9 @@ export default function App() {
 
                 {/* Page 5: Running Countdown Clock */}
                 <PageFive />
+
+                {/* Page 8: Fullscreen Background Page */}
+                <PageEight />
 
                 {/* Page 7: Grand Finale & Official Wedding Hashtag */}
                 <PageSeven />
