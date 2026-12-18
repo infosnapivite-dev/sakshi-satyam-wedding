@@ -200,6 +200,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(42px, min(7.9cqh, 17cqw), 72px)',
                   color: colors.date,
+                  marginBlock: '-1px',
                 }}
               >
                 {event.details.date}
@@ -220,8 +221,8 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(21px, min(3.75cqh, 7.9cqw), 35px)',
                   color: colors.primary,
-                  marginTop: '1.6cqh',
-                  marginBottom: '1.1cqh',
+                  marginTop: 'calc(1.6cqh - 1px)',
+                  marginBottom: 'calc(1.1cqh - 1px)',
                   letterSpacing: '0px',
                   WebkitTextStroke: '0.35px currentColor',
                   fontVariantLigatures: 'common-ligatures contextual',
@@ -233,10 +234,11 @@ export default function EventModal({ event, onClose }) {
 
               {/* Time */}
               <p
-                className="font-donatora font-bold leading-tight whitespace-pre-line"
+                className="font-donatora font-bold whitespace-pre-line"
                 style={{
                   fontSize: 'clamp(17px, min(2.85cqh, 6cqw), 25.5px)',
                   color: colors.accent,
+                  lineHeight: 'calc(1.25em - 1px)',
                 }}
               >
                 {event.details.time}
@@ -248,17 +250,18 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(18.5px, min(3.1cqh, 6.5cqw), 27.5px)',
                   color: colors.preposition,
-                  marginTop: '1.1cqh',
+                  marginTop: 'calc(1.1cqh - 1px)',
                 }}
               >
                 {event.details.preposition}
               </p>
               <p
-                className="font-donatora font-bold leading-tight"
+                className="font-donatora font-bold"
                 style={{
                   fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23.5px)',
                   color: colors.accent,
-                  marginTop: '0.35cqh',
+                  marginTop: 'calc(0.35cqh - 1px)',
+                  lineHeight: 'calc(1.25em - 1px)',
                 }}
               >
                 {event.details.venue}
@@ -270,17 +273,18 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23px)',
                   color: colors.primary,
-                  marginTop: '1.35cqh',
+                  marginTop: 'calc(1.35cqh - 1px)',
                 }}
               >
                 {event.details.dressCodeLabel}
               </p>
               <p
-                className="font-donatora font-semibold leading-tight max-w-[92%] whitespace-pre-line"
+                className="font-donatora font-semibold max-w-[92%] whitespace-pre-line"
                 style={{
                   fontSize: 'clamp(12.5px, min(2.25cqh, 4.75cqw), 20.5px)',
                   color: colors.accent,
-                  marginTop: '0.35cqh',
+                  marginTop: 'calc(0.35cqh - 1px)',
+                  lineHeight: 'calc(1.25em - 1px)',
                 }}
               >
                 {event.details.dressCode}
