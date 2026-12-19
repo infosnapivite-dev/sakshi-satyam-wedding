@@ -20,8 +20,9 @@ export default {
         'screen': '46px',
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', '"Playfair Display"', 'serif'],
-        cormorant: ['"Cormorant Garamond"', 'serif'],
+        serif: ['"Lora"', '"Cormorant Garamond"', '"Playfair Display"', 'serif'],
+        cormorant: ['"Lora"', '"Cormorant Garamond"', 'serif'],
+        lora: ['"Lora"', '"Cormorant Garamond"', 'serif'],
         playfair: ['"Playfair Display"', 'serif'],
         script: ['"Alex Brush"', '"Great Vibes"', '"Cormorant Garamond"', 'cursive', 'serif'],
         wolmer: ['"Wolmer"', '"Cormorant Garamond"', 'serif'],

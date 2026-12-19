@@ -66,7 +66,7 @@ export default function PageThree() {
 
       {/* Elegant Typography Overlay (Upper Right Quadrant matching reference) */}
       <div className="absolute top-[8.5%] right-[4%] w-[52%] max-w-[235px] flex flex-col items-center text-center pointer-events-none select-none gpu-layer z-20">
-        {/* Couple Names (SAKSHI / & / SATYAM) in Wolmer Font */}
+        {/* Couple Names (SAKSHI / & / SATYAM) in Cormorant Garamond Font */}
         <div
           ref={namesRef}
           className="gpu-layer flex flex-col items-center w-full text-[#382419]"
@@ -76,13 +76,13 @@ export default function PageThree() {
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
           }}
         >
-          <span className="font-wolmer font-normal text-[33px] sm:text-[37px] md:text-[32px] leading-[1.05] uppercase">
+          <span className="font-couple font-normal text-[33px] sm:text-[37px] md:text-[32px] leading-[1.05] uppercase">
             SAKSHI
           </span>
-          <span className="font-wolmer font-normal text-[23px] sm:text-[26px] md:text-[22px] leading-[1.1] my-0.5">
+          <span className="font-couple font-normal text-[23px] sm:text-[26px] md:text-[22px] leading-[1.1] my-0.5">
             &amp;
           </span>
-          <span className="font-wolmer font-normal text-[33px] sm:text-[37px] md:text-[32px] leading-[1.05] uppercase">
+          <span className="font-couple font-normal text-[33px] sm:text-[37px] md:text-[32px] leading-[1.05] uppercase">
             SATYAM
           </span>
         </div>

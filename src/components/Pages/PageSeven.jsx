@@ -92,7 +92,7 @@ export default function PageSeven() {
           ref={line2Ref}
           className="font-cormorant italic text-[#f5f0e6] text-[17px] sm:text-[18.5px] md:text-[15.5px] tracking-wide leading-relaxed md:leading-snug font-normal mb-3 sm:mb-3.5 md:mb-2.5 gpu-layer"
         >
-          Sharad Chacha, Shradha and Shreshth  await the pleasure of your presence as Sakshi begins her forever with Satyam.
+          Sharad Chacha, Shradha and Shreshth await the pleasure of your presence as Sakshi begins her forever with Satyam.
         </p>
 
         {/* Ornamental White Divider */}
@@ -105,10 +105,10 @@ export default function PageSeven() {
           />
         </div>
 
-        {/* Couple Names - Scaled Up with Wolmer Font */}
+        {/* Couple Names - Scaled Up with Cormorant Garamond Font */}
         <h2
           ref={namesRef}
-          className="font-wolmer text-[#f5eedc] text-[22px] sm:text-[25px] md:text-[21px] uppercase tracking-[0.18em] font-normal mt-2.5 sm:mt-3 md:mt-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)] gpu-layer"
+          className="font-couple text-[#f5eedc] text-[22px] sm:text-[25px] md:text-[21px] uppercase tracking-[0.18em] font-normal mt-2.5 sm:mt-3 md:mt-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)] gpu-layer"
         >
           SAKSHI &amp; SATYAM
         </h2>

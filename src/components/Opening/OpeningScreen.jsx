@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import gsap from 'gsap';
 import img1 from '../../assets/img1.jpg';
 import img2 from '../../assets/img2.jpg';
+import whiteDividerImg from '../../assets/opening page divider.webp';
 
 export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualScrollRequest }) {
   const [isRemoved, setIsRemoved] = useState(false);
@@ -9,37 +10,35 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
   const [showPrompt, setShowPrompt] = useState(true);
   const img1Ref = useRef(null);
   const promptRef = useRef(null);
-  const pulseTween = useRef(null);
+  const promptItemsRef = useRef([]);
 
-  // Floating gentle entrance and breathing animation for the prompt
+  promptItemsRef.current = [];
+  const addPromptRef = (el) => {
+    if (el && !promptItemsRef.current.includes(el)) {
+      promptItemsRef.current.push(el);
+    }
+  };
+
+  // Smooth line-by-line appearing animation (no floating loop)
   useEffect(() => {
-    if (!promptRef.current) return;
+    if (!promptItemsRef.current.length) return;
 
-    gsap.fromTo(
-      promptRef.current,
-      { autoAlpha: 0, y: -14 },
+    const anim = gsap.fromTo(
+      promptItemsRef.current,
+      { autoAlpha: 0, y: 12 },
       {
         autoAlpha: 1,
         y: 0,
-        duration: 1.1,
-        delay: 0.2,
+        duration: 0.9,
+        delay: 0.25,
+        stagger: 0.22,
         ease: 'power2.out',
         force3D: true,
-        onComplete: () => {
-          pulseTween.current = gsap.to(promptRef.current, {
-            y: 5,
-            duration: 1.8,
-            repeat: -1,
-            yoyo: true,
-            ease: 'sine.inOut',
-            force3D: true,
-          });
-        },
       }
     );
 
     return () => {
-      pulseTween.current?.kill();
+      anim.kill();
     };
   }, []);
 
@@ -54,9 +53,6 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
     }
     if (isBlending) return;
     setIsBlending(true);
-
-    // Stop floating pulse animation
-    pulseTween.current?.kill();
 
     // Smoothly dissolve the prompt text as requested
     if (promptRef.current) {
@@ -126,15 +122,37 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
         </div>
       )}
 
-      {/* "Tap to Light Up the Palace" Prompt Overlay (Positioned at top, clean text layout) */}
+      {/* "Tap to Illuminate the Celebrations of Sakshi and Satyam." Prompt Overlay */}
       {showPrompt && (
         <div
           ref={promptRef}
-          className="absolute top-14 sm:top-16 md:top-14 inset-x-0 flex flex-col items-center justify-center pointer-events-none select-none z-20 px-6 text-center gpu-layer"
+          className="absolute top-[7%] sm:top-[8%] md:top-[7%] inset-x-0 flex flex-col items-center justify-center pointer-events-none select-none z-20 px-6 text-center gpu-layer"
         >
-          <p className="font-cormorant text-[20px] sm:text-[23px] md:text-[20px] font-medium tracking-[0.1em] sm:tracking-[0.14em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.92)]">
-            Tap to Light Up the Fort
+          {/* Top White Divider */}
+          <img
+            ref={addPromptRef}
+            src={whiteDividerImg}
+            alt="Ornamental Divider"
+            className="w-[150px] sm:w-[175px] md:w-[155px] h-auto object-contain -mb-3 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
+            draggable={false}
+          />
+
+          <p className="font-cormorant text-[27px] sm:text-[31px] md:text-[26px] font-medium leading-[1.18] tracking-[0.02em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]">
+            <span ref={addPromptRef} className="block gpu-layer">Tap to Illuminate</span>
+            <span ref={addPromptRef} className="block italic gpu-layer">the Celebrations of</span>
+            <span ref={addPromptRef} className="block gpu-layer">
+              Sakshi <span className="italic">and</span> Satyam.
+            </span>
           </p>
+
+          {/* Bottom White Divider */}
+          <img
+            ref={addPromptRef}
+            src={whiteDividerImg}
+            alt="Ornamental Divider"
+            className="w-[150px] sm:w-[175px] md:w-[155px] h-auto object-contain -mt-3 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
+            draggable={false}
+          />
         </div>
       )}
     </div>

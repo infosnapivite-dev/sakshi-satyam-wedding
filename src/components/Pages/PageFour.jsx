@@ -11,7 +11,7 @@ import rajbaghBg from '../../assets/event backgrounds/rajbagh.webp';
 const ITINERARY_CARDS = [
   {
     id: 'bandhani-bazar',
-    title: 'BANDHANI BAZAR',
+    title: 'BANDHANI BAZAAR',
     topPct: '36.5%',
     bgImage: bandhaniBazarBg,
     details: {
@@ -85,11 +85,11 @@ const ITINERARY_CARDS = [
       date: '23',
       month: 'JANUARY',
       heading: 'LUNAR WHISPER',
-      time: '7:00 pm onwards\n(followed by after party)',
+      time: '7:00 pm onwards\n(Followed by After Party)',
       preposition: 'at',
       venue: 'Aravali Lawns',
       dressCodeLabel: 'Dress Code:',
-      dressCode: 'Aurora-Inspired Glamour-Lehenga &\nFestive Indian Wear',
+      dressCode: 'Aurora-Inspired Glamour - Lehenga &\nFestive Indian Wear',
       offsetTop: '16%',
       colors: {
         primary: '#f3ebd3',

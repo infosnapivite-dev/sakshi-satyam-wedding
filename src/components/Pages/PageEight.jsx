@@ -69,8 +69,8 @@ export default function PageEight() {
         {/* The Venue */}
         <h2
           ref={addToRefs}
-          className="font-cormorant italic font-normal text-[#382419] leading-none gpu-layer"
-          style={{ fontSize: 'clamp(19px, min(3.1cqh, 6.4cqw), 28px)' }}
+          className="font-cormorant italic font-medium text-[#382419] leading-none gpu-layer"
+          style={{ fontSize: 'clamp(21px, calc(min(3.1cqh, 6.4cqw) + 2px), 30px)' }}
         >
           The Venue
         </h2>
@@ -86,12 +86,12 @@ export default function PageEight() {
           />
         </div>
 
-        {/* Venue Name in Wolmer */}
+        {/* Venue Name in Cormorant Garamond */}
         <h3
           ref={addToRefs}
-          className="font-wolmer font-normal text-[#382419] uppercase leading-tight gpu-layer"
+          className="font-couple font-medium text-[#382419] uppercase leading-tight gpu-layer"
           style={{
-            fontSize: 'clamp(17px, min(2.75cqh, 5.5cqw), 25px)',
+            fontSize: 'clamp(19px, calc(min(2.75cqh, 5.5cqw) + 2px), 27px)',
             letterSpacing: '0px',
             fontVariantLigatures: 'common-ligatures contextual',
             fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
@@ -103,9 +103,9 @@ export default function PageEight() {
         {/* Venue Address */}
         <div
           ref={addToRefs}
-          className="font-cormorant font-normal text-[#382419] gpu-layer"
+          className="font-cormorant font-medium text-[#382419] gpu-layer"
           style={{
-            fontSize: 'clamp(12.5px, min(2.05cqh, 4.1cqw), 17.5px)',
+            fontSize: 'clamp(14.5px, calc(min(2.05cqh, 4.1cqw) + 2px), 19.5px)',
             lineHeight: '1.3',
           }}
         >
@@ -119,8 +119,8 @@ export default function PageEight() {
           href="https://www.google.com/maps/search/?api=1&query=Alila+Fort+Bishangarh+Jaipur+Rajasthan"
           target="_blank"
           rel="noopener noreferrer"
-          className="pointer-events-auto inline-flex items-center justify-center gap-1.5 font-cormorant font-normal text-[#382419] hover:opacity-75 transition-opacity gpu-layer"
-          style={{ fontSize: 'clamp(12.5px, min(2.05cqh, 4.1cqw), 17.5px)' }}
+          className="pointer-events-auto inline-flex items-center justify-center gap-1.5 font-cormorant font-medium text-[#382419] hover:opacity-75 transition-opacity gpu-layer"
+          style={{ fontSize: 'clamp(14.5px, calc(min(2.05cqh, 4.1cqw) + 2px), 19.5px)' }}
         >
           <MapPin
             className="fill-[#382419] text-[#f5e7d4] flex-shrink-0"
@@ -146,14 +146,14 @@ export default function PageEight() {
         {/* The Weather */}
         <div ref={addToRefs} className="flex flex-col items-center gpu-layer" style={{ gap: '0.5cqh' }}>
           <h2
-            className="font-cormorant font-normal text-[#382419] leading-none"
-            style={{ fontSize: 'clamp(18px, min(2.9cqh, 6cqw), 26px)' }}
+            className="font-cormorant font-medium text-[#382419] leading-none"
+            style={{ fontSize: 'clamp(20px, calc(min(2.9cqh, 6cqw) + 2px), 28px)' }}
           >
             The Weather
           </h2>
           <p
-            className="font-cormorant font-normal text-[#382419] leading-tight"
-            style={{ fontSize: 'clamp(14px, min(2.25cqh, 4.6cqw), 20px)' }}
+            className="font-cormorant font-medium text-[#382419] leading-tight"
+            style={{ fontSize: 'clamp(16px, calc(min(2.25cqh, 4.6cqw) + 2px), 22px)' }}
           >
             22<sup className="text-[0.65em]">nd</sup> - 24<sup className="text-[0.65em]">th</sup> January 2027
           </p>
@@ -162,7 +162,7 @@ export default function PageEight() {
         {/* Weather Table */}
         <div ref={addToRefs} className="w-[82%] max-w-[340px] gpu-layer" style={{ marginBlock: '0.4cqh' }}>
           <table
-            className="w-full border-collapse font-cormorant text-[#382419]"
+            className="w-full border-collapse font-cormorant font-medium text-[#382419]"
             style={{
               borderTop: '1px solid rgba(181, 145, 98, 0.55)',
               borderBottom: '1px solid rgba(181, 145, 98, 0.55)',
@@ -171,33 +171,33 @@ export default function PageEight() {
             <thead>
               <tr style={{ borderBottom: '1px solid rgba(181, 145, 98, 0.55)' }}>
                 <th
-                  className="font-normal tracking-wider uppercase"
+                  className="font-medium tracking-wider uppercase"
                   style={{
                     width: '44%',
                     paddingBlock: '0.9cqh',
-                    fontSize: 'clamp(11px, min(1.75cqh, 3.6cqw), 15px)',
+                    fontSize: 'clamp(13px, calc(min(1.75cqh, 3.6cqw) + 2px), 17px)',
                     borderRight: '1px solid rgba(181, 145, 98, 0.55)',
                   }}
                 >
                   DATE
                 </th>
                 <th
-                  className="font-normal tracking-wider uppercase"
+                  className="font-medium tracking-wider uppercase"
                   style={{
                     width: '28%',
                     paddingBlock: '0.9cqh',
-                    fontSize: 'clamp(11px, min(1.75cqh, 3.6cqw), 15px)',
+                    fontSize: 'clamp(13px, calc(min(1.75cqh, 3.6cqw) + 2px), 17px)',
                     borderRight: '1px solid rgba(181, 145, 98, 0.55)',
                   }}
                 >
                   HIGH
                 </th>
                 <th
-                  className="font-normal tracking-wider uppercase"
+                  className="font-medium tracking-wider uppercase"
                   style={{
                     width: '28%',
                     paddingBlock: '0.9cqh',
-                    fontSize: 'clamp(11px, min(1.75cqh, 3.6cqw), 15px)',
+                    fontSize: 'clamp(13px, calc(min(1.75cqh, 3.6cqw) + 2px), 17px)',
                   }}
                 >
                   LOW
@@ -218,7 +218,7 @@ export default function PageEight() {
                   <td
                     style={{
                       paddingBlock: '1.1cqh',
-                      fontSize: 'clamp(13px, min(2.05cqh, 4.1cqw), 18px)',
+                      fontSize: 'clamp(15px, calc(min(2.05cqh, 4.1cqw) + 2px), 20px)',
                       borderRight: '1px solid rgba(181, 145, 98, 0.55)',
                     }}
                   >
@@ -228,7 +228,7 @@ export default function PageEight() {
                   <td
                     style={{
                       paddingBlock: '1.1cqh',
-                      fontSize: 'clamp(13px, min(2.05cqh, 4.1cqw), 18px)',
+                      fontSize: 'clamp(15px, calc(min(2.05cqh, 4.1cqw) + 2px), 20px)',
                       borderRight: '1px solid rgba(181, 145, 98, 0.55)',
                     }}
                   >
@@ -237,7 +237,7 @@ export default function PageEight() {
                   <td
                     style={{
                       paddingBlock: '1.1cqh',
-                      fontSize: 'clamp(13px, min(2.05cqh, 4.1cqw), 18px)',
+                      fontSize: 'clamp(15px, calc(min(2.05cqh, 4.1cqw) + 2px), 20px)',
                     }}
                   >
                     {row.low}
@@ -251,9 +251,9 @@ export default function PageEight() {
         {/* Weather Note */}
         <div
           ref={addToRefs}
-          className="font-cormorant italic font-normal text-[#382419] gpu-layer"
+          className="font-cormorant italic font-medium text-[#382419] gpu-layer"
           style={{
-            fontSize: 'clamp(11.5px, min(1.85cqh, 3.6cqw), 16px)',
+            fontSize: 'clamp(13.5px, calc(min(1.85cqh, 3.6cqw) + 2px), 18px)',
             lineHeight: '1.4',
           }}
         >
