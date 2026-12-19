@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import gsap from 'gsap';
 import img1 from '../../assets/img1.jpg';
 import img2 from '../../assets/img2.jpg';
-import whiteDividerImg from '../../assets/opening page divider.webp';
+import whiteDividerImg from '../../assets/white divider.webp';
 
 export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualScrollRequest }) {
   const [isRemoved, setIsRemoved] = useState(false);

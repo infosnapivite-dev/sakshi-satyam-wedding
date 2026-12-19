@@ -101,13 +101,13 @@ export default function PageThree() {
         <div className="gpu-layer flex flex-col items-center w-full">
           <p
             ref={line1Ref}
-            className="font-cormorant italic font-medium text-[#382419] text-[15px] sm:text-[16.5px] md:text-[14.5px] leading-[1.35] tracking-wide"
+            className="font-cormorant italic font-medium text-[#382419] text-[13px] sm:text-[14.5px] md:text-[12.5px] leading-[1.35] tracking-wide"
           >
             And amidst these timeless
           </p>
           <p
             ref={line2Ref}
-            className="font-cormorant italic font-medium text-[#382419] text-[15px] sm:text-[16.5px] md:text-[14.5px] leading-[1.35] tracking-wide"
+            className="font-cormorant italic font-medium text-[#382419] text-[13px] sm:text-[14.5px] md:text-[12.5px] leading-[1.35] tracking-wide"
           >
             walls, a new story begins.
           </p>
