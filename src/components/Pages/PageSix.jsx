@@ -59,7 +59,7 @@ export default function PageSix() {
       {/* Invitation Text Container (Proportionally Scaled for All Mobile & Desktop Screen Sizes) */}
       <div
         className="absolute left-[18%] right-[2%] flex flex-col items-center justify-center text-center pointer-events-none select-none gpu-layer z-20 px-1"
-        style={{ top: '2%', transform: 'translateX(-6px)', gap: 'calc(0.68cqh - 1px)' }}
+        style={{ top: '2%', transform: 'translateX(-6px)', gap: 'calc(0.68cqh - 2px)' }}
       >
         {/* Sacred Om Emblem */}
         <div ref={addToRefs} className="flex justify-center w-full gpu-layer">
@@ -100,7 +100,7 @@ export default function PageSix() {
           className="font-cormorant italic font-medium text-[#382419] gpu-layer"
           style={{
             fontSize: 'clamp(13.5px, calc(min(2.05cqh, 3.9cqw) + 1px), 18.5px)',
-            lineHeight: 'calc(1.25em - 1px)',
+            lineHeight: 'calc(1.25em - 2px)',
           }}
         >
           With the grace of the Almighty <br />and the heavenly blessings of
@@ -141,21 +141,21 @@ export default function PageSix() {
           <p
             ref={addToRefs}
             className="font-cormorant font-medium text-[#382419] tracking-wide gpu-layer"
-            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.15em - 1px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.15em - 2px)' }}
           >
             together with her loved ones,
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-medium text-[#382419] tracking-wide gpu-layer"
-            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.15em - 1px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.15em - 2px)' }}
           >
             requests the honour of your presence
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-medium text-[#382419] tracking-wide gpu-layer"
-            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.15em - 1px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.15em - 2px)' }}
           >
             at the wedding of her beloved granddaughter
           </p>
@@ -220,21 +220,21 @@ export default function PageSix() {
           <p
             ref={addToRefs}
             className="font-cormorant font-medium text-[#382419] gpu-layer"
-            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.375em - 1px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.375em - 2px)' }}
           >
             Grandson of Late Shri Sunil Kr. Mehrotra
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-medium text-[#382419] gpu-layer"
-            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.375em - 1px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.375em - 2px)' }}
           >
             &amp; Smt. Madhu Mehrotra
           </p>
           <p
             ref={addToRefs}
             className="font-cormorant font-medium text-[#382419] gpu-layer"
-            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.375em - 1px)' }}
+            style={{ fontSize: 'clamp(12px, calc(min(1.85cqh, 3.35cqw) + 1px), 16px)', lineHeight: 'calc(1.375em - 2px)' }}
           >
             Son of Mrs. Roli &amp; Mr. Kishan Mehrotra
           </p>

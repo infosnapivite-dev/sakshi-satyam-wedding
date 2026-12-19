@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import gsap from 'gsap';
 import img1 from '../../assets/img1.jpg';
 import img2 from '../../assets/img2.jpg';
-import whiteDividerImg from '../../assets/white divider.webp';
+import whiteDividerImg from '../../assets/opening page divider.webp';
 
 export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualScrollRequest }) {
   const [isRemoved, setIsRemoved] = useState(false);
@@ -128,16 +128,16 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
           ref={promptRef}
           className="absolute top-[7%] sm:top-[8%] md:top-[7%] inset-x-0 flex flex-col items-center justify-center pointer-events-none select-none z-20 px-6 text-center gpu-layer"
         >
-          {/* Top White Divider */}
+          {/* Top Divider */}
           <img
             ref={addPromptRef}
             src={whiteDividerImg}
             alt="Ornamental Divider"
-            className="w-[150px] sm:w-[175px] md:w-[155px] h-auto object-contain -mb-3 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
+            className="w-[125px] sm:w-[145px] md:w-[130px] h-auto object-contain -mb-2.5 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
             draggable={false}
           />
 
-          <p className="font-cormorant text-[27px] sm:text-[31px] md:text-[26px] font-medium leading-[1.18] tracking-[0.02em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]">
+          <p className="font-cormorant text-[23px] sm:text-[27px] md:text-[22px] font-medium leading-[1.18] tracking-[0.02em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]">
             <span ref={addPromptRef} className="block gpu-layer">Tap to Illuminate</span>
             <span ref={addPromptRef} className="block italic gpu-layer">the Celebrations of</span>
             <span ref={addPromptRef} className="block gpu-layer">
@@ -145,12 +145,12 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
             </span>
           </p>
 
-          {/* Bottom White Divider */}
+          {/* Bottom Divider */}
           <img
             ref={addPromptRef}
             src={whiteDividerImg}
             alt="Ornamental Divider"
-            className="w-[150px] sm:w-[175px] md:w-[155px] h-auto object-contain -mt-3 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
+            className="w-[125px] sm:w-[145px] md:w-[130px] h-auto object-contain -mt-2.5 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
             draggable={false}
           />
         </div>
