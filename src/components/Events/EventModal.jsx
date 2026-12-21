@@ -251,7 +251,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(18.5px, min(3.1cqh, 6.5cqw), 27.5px)',
                   color: colors.preposition,
-                  marginTop: 'calc(1.1cqh - 1px)',
+                  marginTop: event.id === 'bandhani-bazar' ? 'calc(1.1cqh - 3px)' : 'calc(1.1cqh - 1px)',
                 }}
               >
                 {event.details.preposition}
@@ -274,7 +274,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23px)',
                   color: colors.primary,
-                  marginTop: 'calc(1.35cqh - 1px)',
+                  marginTop: event.id === 'bandhani-bazar' ? 'calc(1.35cqh - 3px)' : 'calc(1.35cqh - 1px)',
                 }}
               >
                 {event.details.dressCodeLabel}
