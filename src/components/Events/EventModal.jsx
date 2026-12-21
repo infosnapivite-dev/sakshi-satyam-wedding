@@ -177,6 +177,7 @@ export default function EventModal({ event, onClose }) {
             accent: '#d6931f',
             preposition: '#d6931f',
           };
+          const isBandhani = event.id === 'bandhani-bazar';
           return (
             <div
               className="absolute right-0 flex flex-col items-center text-center px-4 pointer-events-none select-none z-20"
@@ -200,7 +201,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(42px, min(7.9cqh, 17cqw), 72px)',
                   color: colors.date,
-                  marginBlock: '-1px',
+                  marginBlock: isBandhani ? '-3px' : '-1px',
                 }}
               >
                 {event.details.date}
@@ -221,8 +222,8 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(21px, min(3.75cqh, 7.9cqw), 35px)',
                   color: colors.primary,
-                  marginTop: 'calc(1.6cqh - 1px)',
-                  marginBottom: 'calc(1.1cqh - 1px)',
+                  marginTop: isBandhani ? 'calc(1.6cqh - 3px)' : 'calc(1.6cqh - 1px)',
+                  marginBottom: isBandhani ? 'calc(1.1cqh - 3px)' : 'calc(1.1cqh - 1px)',
                   letterSpacing: '0px',
                   WebkitTextStroke: event.id === 'lunar-whisper' ? '0px' : '0.35px currentColor',
                   WebkitFontSmoothing: event.id === 'lunar-whisper' ? 'antialiased' : undefined,
@@ -239,7 +240,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(17px, min(2.85cqh, 6cqw), 25.5px)',
                   color: colors.accent,
-                  lineHeight: 'calc(1.25em - 1px)',
+                  lineHeight: isBandhani ? 'calc(1.25em - 3px)' : 'calc(1.25em - 1px)',
                 }}
               >
                 {event.details.time}
@@ -251,7 +252,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(18.5px, min(3.1cqh, 6.5cqw), 27.5px)',
                   color: colors.preposition,
-                  marginTop: event.id === 'bandhani-bazar' ? 'calc(1.1cqh - 3px)' : 'calc(1.1cqh - 1px)',
+                  marginTop: isBandhani ? 'calc(1.1cqh - 5px)' : 'calc(1.1cqh - 1px)',
                 }}
               >
                 {event.details.preposition}
@@ -261,8 +262,8 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23.5px)',
                   color: colors.accent,
-                  marginTop: 'calc(0.35cqh - 1px)',
-                  lineHeight: 'calc(1.25em - 1px)',
+                  marginTop: isBandhani ? 'calc(0.35cqh - 3px)' : 'calc(0.35cqh - 1px)',
+                  lineHeight: isBandhani ? 'calc(1.25em - 3px)' : 'calc(1.25em - 1px)',
                 }}
               >
                 {event.details.venue}
@@ -274,7 +275,7 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(15.5px, min(2.6cqh, 5.5cqw), 23px)',
                   color: colors.primary,
-                  marginTop: event.id === 'bandhani-bazar' ? 'calc(1.35cqh - 3px)' : 'calc(1.35cqh - 1px)',
+                  marginTop: isBandhani ? 'calc(1.35cqh - 5px)' : 'calc(1.35cqh - 1px)',
                 }}
               >
                 {event.details.dressCodeLabel}
@@ -284,8 +285,8 @@ export default function EventModal({ event, onClose }) {
                 style={{
                   fontSize: 'clamp(12.5px, min(2.25cqh, 4.75cqw), 20.5px)',
                   color: colors.accent,
-                  marginTop: 'calc(0.35cqh - 1px)',
-                  lineHeight: 'calc(1.25em - 1px)',
+                  marginTop: isBandhani ? 'calc(0.35cqh - 3px)' : 'calc(0.35cqh - 1px)',
+                  lineHeight: isBandhani ? 'calc(1.25em - 3px)' : 'calc(1.25em - 1px)',
                 }}
               >
                 {event.details.dressCode}
