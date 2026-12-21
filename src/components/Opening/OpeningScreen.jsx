@@ -133,15 +133,15 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
             ref={addPromptRef}
             src={whiteDividerImg}
             alt="Ornamental Divider"
-            className="w-[125px] sm:w-[145px] md:w-[130px] h-auto object-contain -mb-2.5 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
+            className="w-[105px] sm:w-[120px] md:w-[110px] h-auto object-contain -mb-2.5 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
             draggable={false}
           />
 
           <p className="font-cormorant text-[23px] sm:text-[27px] md:text-[22px] font-medium leading-[1.18] tracking-[0.02em] text-[#faf6ee] drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]">
             <span ref={addPromptRef} className="block gpu-layer">Tap to Illuminate</span>
-            <span ref={addPromptRef} className="block italic gpu-layer">the Celebrations of</span>
+            <span ref={addPromptRef} className="block gpu-layer">the Celebrations of</span>
             <span ref={addPromptRef} className="block gpu-layer">
-              Sakshi <span className="italic">and</span> Satyam.
+              Sakshi and Satyam
             </span>
           </p>
 
@@ -150,7 +150,7 @@ export default function OpeningScreen({ onOpen, onSecondImageVisible, onManualSc
             ref={addPromptRef}
             src={whiteDividerImg}
             alt="Ornamental Divider"
-            className="w-[125px] sm:w-[145px] md:w-[130px] h-auto object-contain -mt-2.5 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
+            className="w-[105px] sm:w-[120px] md:w-[110px] h-auto object-contain -mt-2.5 opacity-95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] gpu-layer"
             draggable={false}
           />
         </div>

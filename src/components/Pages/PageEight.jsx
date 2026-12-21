@@ -69,7 +69,7 @@ export default function PageEight() {
         {/* The Venue */}
         <h2
           ref={addToRefs}
-          className="font-cormorant italic font-medium text-[#382419] leading-none gpu-layer"
+          className="font-cormorant font-medium text-[#382419] leading-none gpu-layer"
           style={{ fontSize: 'clamp(21px, calc(min(3.1cqh, 6.4cqw) + 2px), 30px)' }}
         >
           The Venue
@@ -105,7 +105,7 @@ export default function PageEight() {
           ref={addToRefs}
           className="font-cormorant font-medium text-[#382419] gpu-layer"
           style={{
-            fontSize: 'clamp(14.5px, calc(min(2.05cqh, 4.1cqw) + 2px), 19.5px)',
+            fontSize: 'clamp(11.5px, calc(min(2.05cqh, 4.1cqw) + 1px), 16.5px)',
             lineHeight: '1.3',
           }}
         >
@@ -119,14 +119,14 @@ export default function PageEight() {
           href="https://www.google.com/maps/search/?api=1&query=Alila+Fort+Bishangarh+Jaipur+Rajasthan"
           target="_blank"
           rel="noopener noreferrer"
-          className="pointer-events-auto inline-flex items-center justify-center gap-1.5 font-cormorant font-medium text-[#382419] hover:opacity-75 transition-opacity gpu-layer"
-          style={{ fontSize: 'clamp(14.5px, calc(min(2.05cqh, 4.1cqw) + 2px), 19.5px)' }}
+          className="pointer-events-auto inline-flex items-center justify-center gap-2 font-cormorant font-medium text-[#382419] hover:opacity-80 active:scale-[0.98] transition-all px-[19px] py-[5px] rounded-full border border-[#b59162] bg-[#fff8ee]/60 gpu-layer"
+          style={{ fontSize: 'clamp(13.5px, calc(min(2.05cqh, 4.1cqw) + 1px), 18.5px)' }}
         >
           <MapPin
-            className="fill-[#382419] text-[#f5e7d4] flex-shrink-0"
+            className="fill-[#382419] text-[#fff8ee] flex-shrink-0"
             style={{
-              width: 'clamp(14px, min(2.2cqh, 4.5cqw), 19px)',
-              height: 'clamp(14px, min(2.2cqh, 4.5cqw), 19px)',
+              width: 'clamp(16px, min(2.5cqh, 5.1cqw), 21px)',
+              height: 'clamp(16px, min(2.5cqh, 5.1cqw), 21px)',
             }}
           />
           <span>Click here for location</span>
@@ -153,7 +153,7 @@ export default function PageEight() {
           </h2>
           <p
             className="font-cormorant font-medium text-[#382419] leading-tight"
-            style={{ fontSize: 'clamp(16px, calc(min(2.25cqh, 4.6cqw) + 2px), 22px)' }}
+            style={{ fontSize: 'clamp(15px, calc(min(2.25cqh, 4.6cqw) + 1px), 21px)' }}
           >
             22<sup className="text-[0.65em]">nd</sup> - 24<sup className="text-[0.65em]">th</sup> January 2027
           </p>
@@ -251,15 +251,27 @@ export default function PageEight() {
         {/* Weather Note */}
         <div
           ref={addToRefs}
-          className="font-cormorant italic font-medium text-[#382419] gpu-layer"
+          className="font-cormorant italic font-medium text-[#382419] flex flex-col items-center gpu-layer"
           style={{
             fontSize: 'clamp(13.5px, calc(min(1.85cqh, 3.6cqw) + 2px), 18px)',
-            lineHeight: '1.4',
+            lineHeight: '1.3',
           }}
         >
-          <p>Enjoy pleasant days and chilly evenings in Bishangarh.</p>
-          <p>We recommend carrying warm layers for the celebrations.</p>
-          <p>Temperatures shown are seasonal averages and may vary.</p>
+          <p>
+            Enjoy pleasant days and chilly
+            <br />
+            evenings in Bishangarh.
+          </p>
+          <p>
+            We recommend carrying warm
+            <br />
+            layers for the celebrations.
+          </p>
+          <p>
+            Temperatures shown are seasonal
+            <br />
+            averages and may vary.
+          </p>
         </div>
 
         {/* Divider 3 */}

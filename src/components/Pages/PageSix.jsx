@@ -67,7 +67,7 @@ export default function PageSix() {
             src={omLogo}
             alt="Om Emblem"
             className="h-auto object-contain pointer-events-none select-none drop-shadow-sm gpu-layer"
-            style={{ width: 'clamp(22px, min(3.5cqh, 7.6cqw), 35px)' }}
+            style={{ width: 'clamp(20px, min(3.5cqh, 7.6cqw), 33px)' }}
             draggable={false}
           />
         </div>
@@ -88,7 +88,7 @@ export default function PageSix() {
           ref={addToRefs}
           className="font-hindi text-[#382419] tracking-wider font-normal leading-tight gpu-layer"
           style={{
-            fontSize: 'clamp(13px, calc(min(1.95cqh, 3.8cqw) + 1px), 18px)',
+            fontSize: 'clamp(11px, calc(min(1.95cqh, 3.8cqw) + 1px), 16px)',
           }}
         >
           ॥ श्री गणेशाय नमः ॥

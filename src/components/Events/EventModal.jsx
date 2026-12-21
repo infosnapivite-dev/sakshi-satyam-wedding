@@ -224,7 +224,8 @@ export default function EventModal({ event, onClose }) {
                   marginTop: 'calc(1.6cqh - 1px)',
                   marginBottom: 'calc(1.1cqh - 1px)',
                   letterSpacing: '0px',
-                  WebkitTextStroke: '0.35px currentColor',
+                  WebkitTextStroke: event.id === 'lunar-whisper' ? '0px' : '0.35px currentColor',
+                  WebkitFontSmoothing: event.id === 'lunar-whisper' ? 'antialiased' : undefined,
                   fontVariantLigatures: 'common-ligatures contextual',
                   fontFeatureSettings: '"liga" 1, "clig" 1, "calt" 1',
                 }}
